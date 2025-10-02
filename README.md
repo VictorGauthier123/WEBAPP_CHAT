@@ -35,8 +35,8 @@ This project is a web application built with **Flask** that allows:
 
 1. **Clone the project**
    ```bash
-   git clone https://github.com/my-project/webapp-flask.git
-   cd webapp-flask
+   git clone https://github.com/VictorGauthier123/webapp_chat.git
+   cd webapp_chat
    ```
 
 2. **Create a virtual environment**
